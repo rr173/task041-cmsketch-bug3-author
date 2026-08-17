@@ -274,7 +274,7 @@ func (s *Service) CreateFromBudget(epsilon, delta float64, seed uint64) (Info, e
 	if err != nil {
 		return Info{}, err
 	}
-	cfg.Seed = 0
+	cfg.Seed = seed
 	return s.Create(cfg)
 }
 
